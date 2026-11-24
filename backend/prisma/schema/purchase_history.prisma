@@ -1,7 +1,7 @@
 model Purchase_history {
   history_id   String   @id @default(uuid())
   quantity     Int
-  price_paid   Decimal
+  price_paid   Decimal  @db.Decimal(12, 2)
   user         User     @relation(fields: [user_id], references: [id])
   order        Order    @relation(fields: [order_id], references: [order_id])
   product      Product  @relation(fields: [prod_id], references: [prod_id])

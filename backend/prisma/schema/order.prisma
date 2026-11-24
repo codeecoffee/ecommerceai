@@ -1,7 +1,7 @@
 model Order {
   order_id      String             @id @default(uuid())
   status        OrderStatus        @default(PENDING)
-  total         Decimal
+  total         Decimal            @db.Decimal(12, 2)
   purchase_hist Purchase_history[]
   order_items   Order_item[]
   payment       Payment?

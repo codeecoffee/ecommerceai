@@ -5,5 +5,5 @@ model Order_item {
   product           Product @relation(fields: [prod_id], references: [prod_id])
   prod_id           String
   quantity          Int
-  price_at_purchase Decimal
+  price_at_purchase Decimal @db.Decimal(12, 2)
 }
