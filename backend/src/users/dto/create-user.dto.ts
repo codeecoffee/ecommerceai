@@ -30,7 +30,7 @@ export class CreateUserDto {
   @ApiProperty({
     description: "User's photo url",
     example:
-      'https:\/\/images.unsplash.com\/photo-1503944583220-79d8926ad5e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyM3x8VGVlbmFnZXJ8ZW58MHwyfHx8MTY5NzM2MzkxN3ww&ixlib=rb-4.0.3&q=80&w=400',
+      'https://images.unsplash.com/photo-1503944583220-79d8926ad5e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyM3x8VGVlbmFnZXJ8ZW58MHwyfHx8MTY5NzM2MzkxN3ww&ixlib=rb-4.0.3&q=80&w=400',
   })
   @IsUrl()
   @IsOptional()
