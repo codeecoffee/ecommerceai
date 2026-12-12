@@ -1,26 +1,69 @@
 @import "tailwindcss";
-
+@custom-variant dark (&:where(.dark, .dark*));
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --page: #f4f7fc;      /*Page BG */
+  --raised: #ffffff;    /*Cards, fields, panels */
+  --ink: #06183a;       /* texto principal */
+  --muted: #4a5f86;     /*Meta and helper text */
+  --line: #d3dcec;      /*Borders*/
+  --chip: #e3eaf6;      /* bolinha do ícone nas pills */
+  --accent: #ffc928;    /* amarelo: botões, faixa, pill ativa */
+  --accent-ink: #06183a;/* texto em cima do amarelo */
+  --success: #1e7a50;
+  --danger: #c0352b;
+  color-scheme: light;
+}
+
+/* ---------- DARK ---------- */
+.dark {
+  --page: #06183a;
+  --raised: #0e2550;
+  --ink: #ffffff;
+  --muted: #a9b8d6;
+  --line: #22396a;
+  --chip: #1a3366;
+  --accent: #ffc928;
+  --accent-ink: #06183a;
+  --success: #6fd9a0;
+  --danger: #ff9a8f;
+  color-scheme: dark;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+    --color-page: var(--page);
+    --color-raised: var(--raised);
+    --color-ink: var(--ink);
+    --color-muted: var(--muted);
+    --color-line: var(--line);
+    --color-chip: var(--chip);
+    --color-accent: var(--accent);
+    --color-accent-ink: var(--accent-ink);
+    --color-success: var(--success);
+    --color-danger: var(--danger);
+    --font-sans: var(--font-archivo), Helvetica, sans-serif;
+    --font-display: var(--font-figtree), sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  /*background: var(--background);*/
+  /*color: var(--foreground);*/
+  /*font-family: "Archivo", Helvetica, sans-serif;*/
 }
+
+/*@theme inline {*/
+/*  --color-background: var(--background);*/
+/*  --color-foreground: var(--foreground);*/
+/*  --font-sans: var(--font-geist-sans);*/
+/*  --font-mono: var(--font-geist-mono);*/
+/*}*/
+
+/*@media (prefers-color-scheme: dark) {*/
+/*  :root {*/
+/*    --background: #0a0a0a;*/
+/*    --foreground: #ededed;*/
+/*  }*/
+/*}*/
+
+

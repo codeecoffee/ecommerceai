@@ -36,6 +36,8 @@ COPY --from=build /app/node_modules ./node_modules
 RUN pnpm prune --prod
 
 COPY --from=build /app/dist ./dist
+#prevent from running as root
+USER 65532:65532
 
 EXPOSE 3000
 
